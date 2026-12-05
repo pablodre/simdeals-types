@@ -15,4 +15,11 @@ export type {
   DealPageSummary,
   DealsFacets,
   DealsResponse,
+  SetupOwnersBody,
+  SetupOwnersResponse,
+  CatalogItemPrice,
+  CatalogListItem,
+  CatalogItemsFacets,
+  CatalogItemsResponse,
+  CatalogItemsSort,
 } from "./catalog.js";
